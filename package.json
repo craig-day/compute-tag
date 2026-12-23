@@ -22,6 +22,6 @@
     "@octokit/core": "^7.0.8",
     "@octokit/plugin-retry": "^4.0.3",
     "@octokit/plugin-throttling": "^11.0.5",
-    "semver": "^7.5.2"
+    "semver": "^7.8.6"
   }
 }
